@@ -1,0 +1,4 @@
+ClaimFound — Warranty Money Homeowners Forgot. We find and file forgotten appliance warranty claims: owner sends receipt, serial-plate photo and fault video; AI checks manual and coverage, builds the claim packet, tracks deadlines and appeals denials citing the exact clause.
+The Investor, 63 out of 100 so far: When a manufacturer denies a claim, how often does the denial cite a clause that is actually in the manual you can read?
+I answered: Most denials cite a real exclusion, so we screen first: serial-date decode + manual clause check kills wear/misuse/expired cases free. We file only when window and fault match the text; remaining denials are proof/date errors, overturned with receipt, serial photo and clause quoted back. Real clause: close at $0. If overturns <15% after 50 claims, pivot to $19 pre-repair coverage checks.
+The Investor, 84 out of 100: Twenty percent of money the manufacturer actually pays is a fee that only shows up when the fridge does.
